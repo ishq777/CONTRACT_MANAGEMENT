@@ -1,0 +1,8 @@
+{
+    "mandatory_clause":{
+        "high":1,
+        "critical":2,
+        "medium":3,
+        "low":4
+    }
+}
